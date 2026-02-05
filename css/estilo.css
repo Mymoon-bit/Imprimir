@@ -1,0 +1,27 @@
+body{
+background-image:url("../img/fondo.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card{
+background:#2356f07d;
+color:white;
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+margin-bottom:10px;
+}
+
+li{
+list-style:none;
+margin-bottom:15px;
+}
+
+li img{
+width:150px;
+border:2px solid white;
+}
